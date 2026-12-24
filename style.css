@@ -1,0 +1,998 @@
+
+/* =========================================
+   CHRISTMAS FOR RHO
+   DARK ROMANTIC EXPERIENCE
+========================================= */
+
+
+/* COLORI PRINCIPALI */
+
+:root {
+    --black: #10090d;
+    --wine: #421322;
+    --red: #a52c46;
+    --bright-red: #d34b66;
+    --gold: #d7b477;
+    --cream: #f3e7d5;
+    --muted: #cbb9b9;
+}
+
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 40%,
+            #35121f 0%,
+            #160b11 55%,
+            #090609 100%
+        );
+
+    color: var(--cream);
+
+    font-family: 'Montserrat', sans-serif;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 5px;
+}
+
+
+/* =========================================
+   SFONDO ANIMATO
+========================================= */
+
+#ambientEffects {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.ambient-glow {
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+    filter: blur(110px);
+
+    opacity: 0.18;
+
+    animation: glowMovement 14s ease-in-out infinite alternate;
+}
+
+.glow-one {
+    background: #a52c46;
+    top: 5%;
+    left: -150px;
+}
+
+.glow-two {
+    background: #d7b477;
+    bottom: 0;
+    right: -150px;
+    animation-delay: 3s;
+}
+
+.glow-three {
+    background: #6d1836;
+    top: 50%;
+    left: 40%;
+    animation-delay: 6s;
+}
+
+@keyframes glowMovement {
+
+    from {
+        transform: translate(0, 0) scale(0.8);
+    }
+
+    to {
+        transform: translate(100px, -50px) scale(1.3);
+    }
+
+}
+
+
+/* =========================================
+   SCHERMATE
+========================================= */
+
+.screen {
+    display: none;
+
+    position: relative;
+    z-index: 4;
+
+    min-height: 100vh;
+    width: 100%;
+
+    padding: 90px 20px 50px;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.screen.active {
+    display: flex;
+    animation: screenAppear 1s ease;
+}
+
+@keyframes screenAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   TESTI
+========================================= */
+
+h1,
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: clamp(58px, 10vw, 100px);
+    line-height: 1;
+}
+
+h1 span {
+    display: block;
+
+    color: var(--gold);
+    font-style: italic;
+}
+
+h2 {
+    font-size: clamp(38px, 7vw, 62px);
+    line-height: 1.1;
+}
+
+.eyebrow {
+    color: var(--gold);
+
+    font-size: 10px;
+    font-weight: 500;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 25px;
+}
+
+.subtitle {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 2;
+
+    margin: 25px 0 35px;
+}
+
+.small-text,
+.hint {
+    color: #987e83;
+
+    font-size: 9px;
+    letter-spacing: 3px;
+
+    margin-top: 30px;
+}
+
+.description {
+    color: #bca9aa;
+
+    font-size: 13px;
+    line-height: 2;
+
+    margin: 20px 0 40px;
+}
+
+.ornament {
+    color: var(--gold);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   CUORE PRINCIPALE
+========================================= */
+
+.main-heart {
+    color: #c64a61;
+
+    font-size: 90px;
+
+    margin: 25px 0;
+
+    text-shadow: 0 0 35px #d13d5a;
+
+    animation: heartbeat 1.8s infinite;
+}
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.15);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.12);
+    }
+
+}
+
+
+/* =========================================
+   PULSANTI DORATI
+========================================= */
+
+.gold-button {
+    position: relative;
+
+    background: linear-gradient(
+        135deg,
+        #e1c48b,
+        #b68b4d
+    );
+
+    color: #26131a;
+
+    border: none;
+    border-radius: 50px;
+
+    padding: 17px 30px;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+
+    box-shadow: 0 0 25px #c79b5430;
+
+    transition: all 0.35s ease;
+}
+
+.gold-button span {
+    margin-left: 12px;
+}
+
+.gold-button:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 0 35px #d7b47780;
+}
+
+
+/* =========================================
+   PULSANTE MUSICA
+========================================= */
+
+.music-button {
+    position: fixed;
+
+    top: 20px;
+    right: 20px;
+
+    z-index: 20;
+
+    background: #ffffff10;
+
+    color: var(--gold);
+
+    border: 1px solid #d7b47755;
+
+    padding: 12px 18px;
+
+    border-radius: 30px;
+
+    font-size: 10px;
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s;
+}
+
+.music-button:hover {
+    background: #d7b47720;
+    border-color: var(--gold);
+}
+
+.music-button.playing {
+    box-shadow: 0 0 20px #d7b47740;
+}
+
+
+/* =========================================
+   BUSTA ROMANTICA
+========================================= */
+
+.content {
+    max-width: 650px;
+    width: 100%;
+}
+
+.envelope-button {
+    display: block;
+
+    margin: 0 auto;
+
+    background: transparent;
+    border: none;
+
+    padding: 20px;
+
+    transition: transform 0.5s ease;
+}
+
+.envelope-button:hover {
+    transform: translateY(-8px) scale(1.04);
+}
+
+.envelope {
+    position: relative;
+
+    width: 250px;
+    height: 170px;
+
+    background: #6a1e32;
+
+    border: 1px solid #d7b47780;
+
+    border-radius: 5px;
+
+    box-shadow: 0 20px 55px #0009;
+
+    perspective: 700px;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        145deg,
+        #a3374e,
+        #571729
+    );
+}
+
+.envelope-paper {
+    position: absolute;
+
+    left: 15px;
+    right: 15px;
+
+    bottom: 10px;
+
+    height: 135px;
+
+    background: #f3e6d1;
+
+    color: #592437;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    gap: 12px;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+
+    transition: transform 0.9s ease;
+
+    z-index: 2;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        #9b3049,
+        #501426
+    );
+
+    clip-path: polygon(
+        0 0,
+        50% 60%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: #b34259;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 58%
+    );
+
+    transform-origin: top;
+
+    transition: transform 0.8s ease;
+
+    z-index: 5;
+}
+
+.seal {
+    position: absolute;
+
+    top: 65px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: var(--gold);
+
+    color: #781d32;
+
+    width: 38px;
+    height: 38px;
+
+    border-radius: 50%;
+
+    display: grid;
+    place-items: center;
+
+    box-shadow: 0 0 15px #0005;
+
+    z-index: 6;
+
+    transition: opacity 0.4s;
+}
+
+.envelope-label {
+    position: absolute;
+
+    bottom: 12px;
+    left: 0;
+    right: 0;
+
+    color: white;
+
+    font-size: 9px;
+    letter-spacing: 3px;
+
+    z-index: 7;
+}
+
+.envelope-button.opening .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.envelope-button.opening .seal {
+    opacity: 0;
+}
+
+.envelope-button.opening .envelope-paper {
+    transform: translateY(-80px);
+}
+
+
+/* =========================================
+   LETTERA D'AMORE
+========================================= */
+
+.letter-card {
+    position: relative;
+
+    width: min(100%, 650px);
+
+    padding: 45px 38px;
+
+    background: linear-gradient(
+        145deg,
+        #f3e6d1,
+        #e6d1b3
+    );
+
+    color: #45212a;
+
+    border: 3px double #b68b4d;
+
+    box-shadow: 0 20px 80px #0009;
+
+    animation: letterAppear 1s ease;
+}
+
+@keyframes letterAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+.letter-decoration {
+    color: #b68b4d;
+
+    letter-spacing: 12px;
+
+    margin-bottom: 25px;
+}
+
+.letter-card .eyebrow {
+    color: #936c45;
+
+    font-size: 9px;
+}
+
+.letter-card h2 {
+    font-size: 42px;
+
+    font-style: italic;
+
+    margin-bottom: 25px;
+}
+
+.letter-text {
+    min-height: 200px;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 21px;
+
+    line-height: 1.9;
+
+    text-align: left;
+
+    white-space: pre-line;
+
+    color: #45212a;
+}
+
+.letter-signature {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 21px;
+
+    font-style: italic;
+
+    text-align: right;
+
+    margin: 25px 0;
+
+    color: #6d3440;
+}
+
+.letter-signature span {
+    color: #a52c46;
+    font-size: 26px;
+}
+
+
+/* =========================================
+   SORPRESA FINALE
+========================================= */
+
+.final-content {
+    width: 100%;
+    max-width: 650px;
+}
+
+.final-stars {
+    color: var(--gold);
+
+    letter-spacing: 15px;
+
+    font-size: 25px;
+
+    margin-bottom: 25px;
+
+    animation: starTwinkle 2s infinite alternate;
+}
+
+@keyframes starTwinkle {
+
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+.final-heart {
+    color: #d34b66;
+
+    font-size: 115px;
+
+    margin: 25px 0;
+
+    text-shadow: 0 0 45px #e33e60;
+
+    animation: heartbeat 1.5s infinite;
+}
+
+.final-message {
+    max-width: 450px;
+
+    margin: 25px auto 35px;
+
+    color: #d4c1c2;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 24px;
+
+    line-height: 1.7;
+}
+
+.heart-button {
+    background: transparent;
+
+    border: 1px solid var(--gold);
+
+    color: var(--gold);
+
+    padding: 16px 38px;
+
+    border-radius: 40px;
+
+    transition: 0.3s;
+}
+
+.heart-button:hover {
+    background: var(--gold);
+
+    color: #241018;
+
+    transform: scale(1.08);
+}
+
+.heart-button:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+.final-secret {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 29px;
+
+    color: var(--gold);
+
+    line-height: 1.7;
+
+    margin-top: 35px;
+
+    animation: screenAppear 1.5s ease;
+}
+
+.footer {
+    color: #9c737e;
+
+    font-size: 9px;
+
+    letter-spacing: 4px;
+
+    margin-top: 60px;
+}
+
+
+/* =========================================
+   NEVE
+========================================= */
+
+#snow {
+    position: fixed;
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 2;
+
+    overflow: hidden;
+}
+
+.snowflake {
+    position: absolute;
+    top: -25px;
+
+    color: white;
+
+    opacity: 0.7;
+
+    animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+
+    to {
+        transform: translateY(110vh) translateX(40px);
+        opacity: 0.1;
+    }
+
+}
+
+
+/* =========================================
+   PARTICELLE AUTOMATICHE
+========================================= */
+
+#particles {
+    position: fixed;
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 2;
+}
+
+.particle {
+    position: absolute;
+
+    bottom: -40px;
+
+    color: var(--gold);
+
+    pointer-events: none;
+
+    text-shadow: 0 0 15px var(--gold);
+
+    animation: particleFloat linear forwards;
+}
+
+@keyframes particleFloat {
+
+    0% {
+        transform: translateY(0) rotate(0deg) scale(0.5);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.9;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg) scale(1.4);
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================================
+   PETALI DI ROSA
+========================================= */
+
+.petal {
+    position: fixed;
+
+    top: -30px;
+
+    pointer-events: none;
+
+    z-index: 3;
+
+    animation: petalFall linear forwards;
+}
+
+@keyframes petalFall {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.9;
+    }
+
+    100% {
+        transform: translateY(110vh) translateX(100px) rotate(720deg);
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================================
+   STELLE LUMINOSE
+========================================= */
+
+.generated-star {
+    position: fixed;
+
+    color: #f5d99e;
+
+    pointer-events: none;
+
+    z-index: 2;
+
+    animation: generatedTwinkle 2s ease-in-out infinite alternate;
+}
+
+@keyframes generatedTwinkle {
+
+    from {
+        opacity: 0.2;
+        transform: scale(0.6);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.4);
+    }
+
+}
+
+
+/* =========================================
+   CUORI VOLANTI
+========================================= */
+
+.floating-heart {
+    position: fixed;
+
+    z-index: 30;
+
+    pointer-events: none;
+
+    color: #f05b78;
+
+    text-shadow: 0 0 15px #f05b78;
+
+    animation: heartFly 2.5s ease-out forwards;
+}
+
+@keyframes heartFly {
+
+    0% {
+        opacity: 1;
+
+        transform:
+            translate(0, 0)
+            scale(0.5)
+            rotate(0);
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translate(var(--x), -250px)
+            scale(2)
+            rotate(40deg);
+    }
+
+}
+
+
+/* =========================================
+   NASCONDI ELEMENTI
+========================================= */
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =========================================
+   SMARTPHONE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .screen {
+        padding: 85px 18px 35px;
+    }
+
+    .letter-card {
+        padding: 35px 22px;
+    }
+
+    .letter-card h2 {
+        font-size: 36px;
+    }
+
+    .letter-text {
+        font-size: 19px;
+    }
+
+    .music-button {
+        top: 12px;
+        right: 12px;
+    }
+
+    .envelope {
+        width: 220px;
+        height: 150px;
+    }
+
+    .final-heart {
+        font-size: 90px;
+    }
+
+    .final-message {
+        font-size: 21px;
+    }
+
+}
+
+
+/* =========================================
+   RIDUZIONE ANIMAZIONI
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+
+}

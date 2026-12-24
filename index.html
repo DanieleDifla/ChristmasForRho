@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#10090d">
+
+    <title>For Rho ❤️ | A Christmas Surprise</title>
+
+    <!-- FONT GRATUITI GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- COLLEGAMENTO CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- SFONDO ED EFFETTI AUTOMATICI -->
+    <div id="ambientEffects">
+        <div class="ambient-glow glow-one"></div>
+        <div class="ambient-glow glow-two"></div>
+        <div class="ambient-glow glow-three"></div>
+    </div>
+
+    <div id="snow"></div>
+    <div id="particles"></div>
+
+    <!-- MUSICA -->
+    <audio id="backgroundMusic" loop preload="none">
+        <source src="music/natale.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- PULSANTE MUSICA -->
+    <button id="musicButton" class="music-button">
+        ♫ Attiva musica
+    </button>
+
+
+    <!-- =================================
+         SCHERMATA 1 - BENVENUTA
+    ================================== -->
+
+    <section id="intro" class="screen active">
+
+        <div class="intro-content">
+
+            <p class="eyebrow">
+                A LITTLE CHRISTMAS SURPRISE
+            </p>
+
+            <div class="ornament">✦</div>
+
+            <h1>
+                For You,
+                <span>Rho</span>
+            </h1>
+
+            <div class="main-heart">♥</div>
+
+            <p class="subtitle">
+                volevo scriverti una Lettera a mano.<br>
+                Ma purtroppo passeremo il Natale separati (Sad).
+            </p>
+
+            <button id="startButton" class="gold-button">
+                SCOPRI LA TUA SORPRESA
+                <span>→</span>
+            </button>
+
+            <p class="small-text">
+                MADE WITH LOVE · CHRISTMAS
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCHERMATA 2 - LA BUSTA
+    ================================== -->
+
+    <section id="envelopeScreen" class="screen">
+
+        <div class="content">
+
+            <p class="eyebrow">
+                SOMETHING JUST FOR YOU
+            </p>
+
+            <h2>
+                Una lettera<br>
+                per te.
+            </h2>
+
+            <p class="description">
+                Ho messo in queste parole<br>
+                tutto quello che provo per te.
+            </p>
+
+            <button id="envelopeButton" class="envelope-button"
+                aria-label="Apri la lettera">
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="envelope-paper">
+                        <span>Per Rho,</span>
+                        <span>con amore ♥</span>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="seal">♥</div>
+
+                    <div class="envelope-label">
+                        OPEN WITH LOVE
+                    </div>
+
+                </div>
+
+            </button>
+
+            <p class="hint">
+                CLICCA SULLA BUSTA PER APRIRLA
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCHERMATA 3 - LETTERA D'AMORE
+    ================================== -->
+
+    <section id="letterScreen" class="screen">
+
+        <div class="letter-card">
+
+            <div class="letter-decoration">
+                ✦ ♥ ✦
+            </div>
+
+            <p class="eyebrow">
+                CHRISTMAS · A LETTER FOR YOU
+            </p>
+
+            <h2>
+                Mia dolce Rho,
+            </h2>
+
+            <div id="letterText" class="letter-text"></div>
+
+            <p class="letter-signature hidden" id="signature">
+                Con tutto il mio cuore,
+                <span>♥</span>
+            </p>
+
+            <button id="finalButton" class="gold-button hidden">
+                C'È ANCORA UNA SORPRESA
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SCHERMATA 4 - SORPRESA FINALE
+    ================================== -->
+
+    <section id="finalScreen" class="screen">
+
+        <div class="final-content">
+
+            <div class="final-stars">
+                ✦ ✧ ✦
+            </div>
+
+            <p class="eyebrow">
+                MY CHRISTMAS WISH
+            </p>
+
+            <h2>
+                Il mio regalo<br>
+                sei tu.
+            </h2>
+
+            <div class="final-heart">
+                ♥
+            </div>
+
+            <p class="final-message">
+                Non importa quanti Natali passeranno,
+                il mio desiderio sarà sempre quello
+                di averti accanto.
+                <br><br>
+                Sei una delle cose più belle
+                che la vita mi abbia regalato.
+            </p>
+
+            <button id="heartButton" class="heart-button">
+                PREMI QUI ♥
+            </button>
+
+            <p id="finalSecret" class="final-secret hidden">
+                Buon Natale, amore mio.<br>
+                Ti Amo tanto, Rho. ❤️
+            </p>
+
+            <p class="footer">
+                MADE WITH LOVE · JUST FOR YOU
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- COLLEGAMENTO JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
